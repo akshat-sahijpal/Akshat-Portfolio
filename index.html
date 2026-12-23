@@ -126,3 +126,541 @@
   .group[data-active="true"]{border-color:#aa86d5;background:#2d203a}
   .group h3{display:flex;align-items:center;gap:7px;font-size:.91rem;line-height:1.3}
   .group h3 .i{color:#d7b8ff;width:16px;height:16px}.group p{font-size:.75rem;margin-top:5px}.group .chips{margin-top:9px}
+  .inspector{border-left:1px solid #453750;background:radial-gradient(ellipse at 50% 10%,#362345,#201829 76%);padding:19px 15px;display:flex;flex-direction:column;align-items:start;gap:11px}
+  .inspector .eyebrow{color:#e1c4ff}
+  .inspector h3{font-size:1.17rem;line-height:1.2;letter-spacing:-.03em}.inspector p{font-size:.82rem;color:#d4c7df}
+  .seg{display:flex;flex-wrap:wrap;gap:4px}.seg button{border:1px solid #574668;background:#241a30;border-radius:6px;font-size:.73rem;padding:5px 8px;min-height:33px;line-height:1.2}.seg button:hover{border-color:#bc97e7}.seg button[aria-pressed=true]{background:#dfc9ff;border-color:#dfc9ff;color:#241536;font-weight:700}
+  .stack-diagram{display:flex;align-items:center;gap:5px;margin-top:auto;padding-top:3px;width:100%;font-size:.6rem;color:#ddc3f6}.stack-diagram .wire{flex:1;min-width:4px;height:1px;background:#987fb6}.stack-diagram span:not(.wire){border:1px solid #73598a;border-radius:5px;padding:3px 5px}
+  .projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+  .project{display:flex;flex-direction:column}.project-art{aspect-ratio:2.08;position:relative;border-bottom:1px solid #4a3b56;overflow:hidden;background:#332343}
+  .project-art svg{width:100%;height:100%}.project-art .tiny{position:absolute;left:10px;top:9px;color:#f1dffc;font-size:.59rem}.project:nth-child(2) .project-art{background:#1e3437}.project:nth-child(3) .project-art{background:#403039}
+  .project-copy{padding:15px;display:flex;flex-direction:column;align-items:start;flex:1}
+  .project-copy h3{font-size:1.16rem;line-height:1.2;letter-spacing:-.035em;margin:3px 0 6px}
+  .project-copy p{font-size:.8rem;margin-bottom:10px}.project-copy .icon-link{margin-top:auto;font-size:.78rem}.project-copy .icon-link .i{width:14px;height:14px}
+  .records{padding:16px}.records header{display:flex;align-items:center;gap:8px;margin-bottom:9px}.records header .i{color:var(--lilac)}.records h3{font-size:1rem;letter-spacing:-.015em}
+  .record{display:grid;grid-template-columns:9px 1fr;gap:10px;align-items:start;padding:9px 0;border-top:1px solid var(--line-soft)}
+  .record::before{content:"";width:5px;height:5px;border-radius:50%;margin:8px 0 0 1px;background:#d9b8ff}.record:nth-of-type(even)::before{background:#a5edd4}
+  .record strong{font-size:.84rem;line-height:1.3;display:block}.record p{font-size:.75rem;margin-top:3px}
+  .languages{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .contact{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px;position:relative;isolation:isolate;padding:32px 26px;background:radial-gradient(ellipse at top right,#573863,#231b2e 73%);border-color:#70587f}
+  .contact h2{font-size:clamp(2.4rem,5vw,3.8rem);margin:7px 0 9px}
+  .contact .eyebrow{color:#e8c2f4}.contact p{max-width:37ch}.contact-actions{display:flex;flex-wrap:wrap;gap:7px;justify-content:end}
+  .contact::after{position:absolute;content:"";inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(124deg,transparent 0 22px,#f0c3ff0b 23px,transparent 24px 39px);mask-image:linear-gradient(90deg,transparent 25%,#000)}
+  footer{padding:20px 0 100px;color:var(--dim);font:500 .69rem/1.6 var(--mono)}.foot-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}.foot-inner a{min-height:42px}
+  #copy-note{margin-top:7px;min-height:1.4em;font-size:.78rem;color:#daffd9}
+  dialog{width:min(calc(100% - 30px),510px);max-height:calc(100% - 30px);margin:clamp(15px,15vh,145px) auto auto;padding:0;color:var(--text);background:#241c31;border:1px solid #78648d;border-radius:13px;box-shadow:0 25px 85px #000b}
+  dialog::backdrop{background:#0d0915b3;backdrop-filter:blur(5px)}
+  .palette-head{display:flex;justify-content:space-between;align-items:center;padding:13px 15px;border-bottom:1px solid #51415e}.palette-head h2{font-size:1.05rem}.palette-head button{display:grid;place-items:center;width:34px;height:34px;border:1px solid #6c577d;border-radius:7px;background:#352842}
+  .query{display:flex;align-items:center;gap:9px;margin:13px 14px 7px;padding:0 10px;border:1px solid #765f92;border-radius:7px;color:#dec1fd;background:#180f23}.query:focus-within{outline:2px solid var(--mint);outline-offset:3px}.query input{color:var(--text);background:none;border:0;outline:0;min-height:42px;width:100%}.query input::placeholder{color:#b4a1c9}
+  .commands{padding:6px 10px 11px}.commands a,.commands button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:8px 9px;border:1px solid transparent;background:transparent;border-radius:6px;text-align:left;font-size:.9rem}.commands a:hover,.commands button:hover,.commands a:focus-visible,.commands button:focus-visible{background:#3e2d4e;border-color:#806596}.commands .tiny{font-size:.57rem}.command-help{padding:0 14px 12px;color:#d3c3e1;font-size:.73rem}
+  @media(max-width:980px){
+    .wrap{width:calc(100% - 44px)}.window-grid{grid-template-columns:141px minmax(0,1fr)}.profile{padding:28px 20px 28px 26px;min-height:370px;gap:14px}.finder{padding-inline:7px}
+  }
+  @media(max-width:760px){
+    .menulinks{display:none}.top-inner{gap:12px}.desktop{padding-top:23px}.window-grid{grid-template-columns:minmax(0,1fr)}.finder{display:none}.profile{padding:27px 22px;min-height:0}.profile h1{font-size:clamp(3.2rem,9vw,5.3rem)}.section{padding-top:42px}.section + .section{padding-top:58px}.stack-body{grid-template-columns:minmax(0,1fr)}.inspector{border-left:0;border-top:1px solid #453750}.stack-diagram{max-width:270px}.projects{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-actions{max-width:225px}
+  }
+  @media(max-width:540px){
+    .wrap{width:calc(100% - 28px)}.top-inner{width:calc(100% - 28px)}.online,.find kbd,.chrome-side{display:none}.desktop{padding:18px 0 28px}.desktop-caption{font-size:.56rem}.profile{grid-template-columns:minmax(0,1fr);padding:19px;gap:16px}.profile h1{font-size:clamp(2.9rem,11vw,4.25rem);margin:14px 0 9px}.intro{margin:6px 0 14px;font-size:.84rem}.hero-art{aspect-ratio:1.64}.art-top,.art-bottom{font-size:.51rem}.telemetry{gap:5px}.stat{padding:8px 6px;gap:3px;grid-template-columns:minmax(0,1fr)}.stat > .i{width:24px;height:24px;padding:4px;border-radius:6px}.stat strong{font-size:.78rem}.stat small{font-size:.63rem;margin-top:3px}.statusbar{font-size:.56rem}.section-head{flex-wrap:wrap;gap:10px;margin-bottom:16px}.section-head p{margin-top:8px}.work-grid,.profile-grid,.projects{grid-template-columns:minmax(0,1fr)}.work-art{height:145px}.work-copy{padding:15px 14px 12px}.callout{grid-template-columns:auto 1fr;padding:10px;gap:7px}.callout .tiny{grid-column:2}.timeline::before{left:6px}.job{grid-template-columns:13px minmax(0,1fr);gap:4px 11px}.job time,.job .period{grid-column:2;text-align:left;margin:6px 0 0}.job .pin{grid-column:1;grid-row:2;margin-top:15px}.job-panel{grid-column:2;padding:11px;grid-template-columns:minmax(0,1fr);gap:3px}.job-panel .eyebrow{grid-row:1}.groups{gap:6px;padding:8px}.group{padding:8px}.group .chip{padding:3px 5px;font-size:.61rem}.group h3{font-size:.81rem}.group h3 .i{width:13px;height:13px}.contact{grid-template-columns:minmax(0,1fr);gap:13px;padding:20px 14px}.contact-actions{justify-content:start;max-width:none}.dock{bottom:max(8px,env(safe-area-inset-bottom))}footer{padding-bottom:82px}
+  }
+  @media(max-width:340px){.hero-actions .btn{padding-inline:9px;font-size:.75rem}.desktop-caption span:last-child{display:none}.groups{grid-template-columns:minmax(0,1fr)}.section-bar{gap:5px}.section-bar span:last-of-type{letter-spacing:.04em}.statusbar span:last-child{display:none}}
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.dock a:hover,.dock a:focus-visible{transform:none}}
+  @media print{
+    :root{color-scheme:light;--text:#14121a;--muted:#35313e;--dim:#433d4d;--lilac:#412767;--line:#bbb1c7;--line-soft:#ddd4e6;--panel:#fff}
+    body,.desktop,.profile,.finder,.chrome,.statusbar,.stat,.card,.job-panel,.job:first-child .job-panel,.stack-window,.group,.group[data-active=true],.contact,.callout{background:white!important;color:#14121a!important;box-shadow:none!important}
+    .topbar,.dock,.skip,.wall,.finder,.hero-art,.hero-actions,.desktop-caption,.scroll-note,.work-art,.project-art,.inspector,.stack-window .chrome,.statusbar,.window .chrome,.groups~*,[data-js],#copy-note,.contact::after{display:none!important}
+    .desktop::after{display:none}.wrap{width:100%}.window-grid,.profile,.stack-body{display:block}.desktop,.profile,.section,.section + .section{padding:10px 0}.window{border:0}.profile h1{font-size:38pt}.profile h1 span{display:inline;color:#412767}.profile h1 span::before{content:" "}.profile .label,.role,.intro,.section-bar,.contact .eyebrow,.callout p,.callout .tiny,.callout strong,.stat small,.job-panel p,.job-panel .employer,.job-panel .eyebrow,.job time,.job .period,.work-copy .overline{color:#2e2339}.section-head h2,.contact h2{font-size:24pt}.section-head{margin-bottom:8px}.card,.job,.stat,.group{break-inside:avoid}.chip{color:#24202b;background:white;border-color:#aaa}.projects>[hidden]{display:flex!important}.icon-link{min-height:24px}footer{padding:10px 0}details>p{display:none}
+  }
+</style>
+</head>
+<body>
+<svg class="sr" width="0" height="0" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-mark" viewBox="0 0 24 24"><path d="m3 17 4.5-10L12 17m-7.5-3h6m4.5-7h4l2 3-2 2h-4v5m4-5 2 3-2 2h-4"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 9v11"/></symbol>
+  <symbol id="i-work" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="3"/><path d="M10 6h4m-3 12h2"/></symbol>
+  <symbol id="i-time" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="3"/><path d="M7 5V3m10 2V3M3 10h18m-13 5h2m4 0h2"/></symbol>
+  <symbol id="i-stack" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-5 6 5 6m8-12 5 6-5 6m-2-15-4 18"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8 14-2 7 6-3 6 3-2-7m-6-5 1.5 1.5L14 8"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol>
+  <symbol id="i-git" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m15 4v-3.5c0-1-.3-1.6-.8-2 2.6-.3 5.3-1.3 5.3-5.8a4.5 4.5 0 0 0-1.2-3.1c.2-.8.2-2-.2-3.1-1 0-2 .4-3 1a13 13 0 0 0-6.2 0c-1-.6-2-1-3-1-.4 1.1-.4 2.3-.2 3.1a4.5 4.5 0 0 0-1.2 3.1c0 4.5 2.7 5.5 5.3 5.8-.5.4-.8 1.1-.8 2V21" transform="translate(-1 0)"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6m0-10v.1m4 9.9v-6m0 2.5c0-3.5 5-3.7 5 0V17"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M2 12h5l3-7 4 14 3-7h5"/></symbol>
+  <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M6 7v10m12-10v2a4 4 0 0 1-4 4H6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4v-6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v6h-3M7 14h10v7H7zm10-3h.1"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+</svg>
+<a class="skip" href="#overview">Skip to content</a>
+<header class="topbar">
+  <div class="top-inner">
+    <a class="brand" href="#overview" aria-label="Akshat Sahijpal, overview"><span class="mark"><svg class="i" aria-hidden="true"><use href="#i-mark"/></svg></span>Akshat Sahijpal</a>
+    <nav class="menulinks" aria-label="Sections"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#stack">Stack</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <div class="top-actions"><span class="online">Android · Kotlin Multiplatform</span><button type="button" class="find" data-js data-palette hidden aria-haspopup="dialog"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg>Find <kbd id="shortcut">Ctrl K</kbd></button></div>
+  </div>
+  <div class="reading-line" aria-hidden="true"></div>
+</header>
+<main>
+  <section class="desktop" id="overview" tabindex="-1" aria-labelledby="name">
+    <svg class="wall" viewBox="0 0 1440 650" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#1b102c"/><stop offset=".44" stop-color="#422052"/><stop offset="1" stop-color="#ae648d"/></linearGradient>
+        <linearGradient id="band" x1="0" y1="1" x2="1" y2=".1" gradientUnits="objectBoundingBox"><stop stop-color="#382044"/><stop offset=".45" stop-color="#8f4c80"/><stop offset=".74" stop-color="#de99ad"/><stop offset="1" stop-color="#ffceaf"/></linearGradient>
+        <linearGradient id="fold" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#5a346f"/><stop offset=".5" stop-color="#9a5d9c"/><stop offset="1" stop-color="#321c55"/></linearGradient>
+        <pattern id="stars" width="39" height="41" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r=".7" fill="#ecbee6" opacity=".27"/><circle cx="23" cy="29" r=".5" fill="#ddaafa" opacity=".19"/></pattern>
+      </defs>
+      <rect width="1440" height="650" fill="url(#sky)"/>
+      <path d="M-70 540C280 551 497 171 902 157c235-8 366-71 584-220l30 741H-70Z" fill="url(#band)"/>
+      <path d="M-52 607c297 22 507-270 794-334 384-85 540-60 758-299v700H-52Z" fill="url(#fold)"/>
+      <path d="M-70 666c272-67 560-260 836-287 319-31 533-92 721-282v581Z" fill="#492765"/>
+      <path d="M-60 664c339-73 511-159 857-193 293-28 513-70 669-222v422Z" fill="#2c1a47"/>
+      <path d="M-50 571c260-2 496-272 822-339 386-80 543-110 730-272M-50 583c260-2 496-269 822-338 386-80 543-111 730-271M-50 596c260-2 496-267 822-338 386-81 543-112 730-271M-50 611c260-2 496-265 822-336 386-85 543-112 730-271" fill="none" stroke="#ffe0e4" opacity=".2" stroke-width="1"/>
+      <rect width="1440" height="650" fill="url(#stars)"/>
+    </svg>
+    <div class="wrap">
+      <div class="desktop-caption eyebrow"><span data-motion="left"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg>Mobile engineering portfolio</span><span data-motion="left">01 / Desktop</span></div>
+      <div class="window">
+        <div class="chrome"><span class="dots" aria-hidden="true"><span></span><span></span><span></span></span><span class="chrome-title"><svg class="i" aria-hidden="true"><use href="#i-folder"/></svg> Akshat Sahijpal</span><span class="chrome-side tiny">Portfolio</span></div>
+        <div class="window-grid">
+          <aside class="finder">
+            <nav aria-label="Portfolio folders"><span class="tiny">Portfolio</span>
+              <ul>
+                <li data-motion="left"><a href="#overview" aria-current="location"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg>Overview</a></li>
+                <li data-motion="left"><a href="#work"><svg class="i" aria-hidden="true"><use href="#i-work"/></svg>Selected work</a></li>
+                <li data-motion="left"><a href="#experience"><svg class="i" aria-hidden="true"><use href="#i-time"/></svg>Experience</a></li>
+                <li data-motion="left"><a href="#stack"><svg class="i" aria-hidden="true"><use href="#i-stack"/></svg>Toolbox</a></li>
+                <li data-motion="left"><a href="#projects"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg>Open source</a></li>
+                <li data-motion="left"><a href="#profile"><svg class="i" aria-hidden="true"><use href="#i-award"/></svg>Credentials</a></li>
+              </ul>
+            </nav>
+            <nav aria-label="External profiles"><span class="tiny">External</span>
+              <ul>
+                <li data-motion="left"><a href="https://github.com/akshat-sahijpal"><svg class="i" aria-hidden="true"><use href="#i-git"/></svg>GitHub</a></li>
+                <li data-motion="left"><a href="https://www.linkedin.com/in/akshat-sahijpal-651b441a6/"><svg class="i" aria-hidden="true"><use href="#i-in"/></svg>LinkedIn</a></li>
+              </ul>
+            </nav>
+          </aside>
+          <div class="profile">
+            <div>
+              <p class="label eyebrow" data-motion="left">Mobile developer · PhysicsWallah</p>
+              <h1 id="name">Akshat <span data-motion="rise">Sahijpal</span></h1>
+              <p class="role" data-motion="rise">Native Android. Shared Kotlin.</p>
+              <p class="intro" data-motion="rise">I build Android apps with Jetpack Compose and share code across Android and iOS with Kotlin Multiplatform.</p>
+              <div class="hero-actions"><a class="btn primary" href="#work" data-motion="rise">Explore my work <svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a><a class="btn" href="#contact" data-motion="rise">Get in touch <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+            </div>
+            <div class="hero-art" data-motion="scale" aria-hidden="true">
+              <svg viewBox="0 0 420 385" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <pattern id="heroGrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#d6b5fb" stroke-opacity=".14" stroke-width="1"/></pattern>
+                  <linearGradient id="ring" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f0c1fe"/><stop offset=".55" stop-color="#9368e6"/><stop offset="1" stop-color="#80ecd4"/></linearGradient>
+                  <linearGradient id="unit" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#72509b"/><stop offset="1" stop-color="#2a1e47"/></linearGradient>
+                  <radialGradient id="orbglow"><stop stop-color="#b78ffd" stop-opacity=".42"/><stop offset="1" stop-color="#8953cb" stop-opacity="0"/></radialGradient>
+                </defs>
+                <rect width="420" height="385" fill="url(#heroGrid)"/>
+                <circle cx="210" cy="191" r="157" fill="url(#orbglow)"/>
+                <g transform="translate(210 191) rotate(-19)">
+                  <g data-motion="ink"><ellipse rx="153" ry="74" fill="none" stroke="#be93f7" stroke-width="1" opacity=".55"/><ellipse rx="129" ry="58" fill="none" stroke-dasharray="3 5" stroke="#e1c3fb" opacity=".48"/></g>
+                  <g data-motion="ink"><ellipse rx="168" ry="93" fill="none" stroke="#77559f" stroke-width="1"/><ellipse rx="148" ry="73" transform="rotate(58)" fill="none" stroke="url(#ring)" stroke-width="1.1" opacity=".7"/></g>
+                  <g data-motion="ink"><circle cx="153" cy="0" r="4" fill="#b9fdeb"/><circle cx="-137" cy="-34" r="3" fill="#f3c5ff"/><circle cx="58" cy="76" r="3" fill="#e8b6ff"/></g>
+                </g>
+                <path d="M54 82h31l16 16h31m156 190h35l16 16h31M52 256h57m199-139h58" fill="none" stroke="#a989c7" stroke-dasharray="2 4" opacity=".7"/>
+                <g data-motion="ink"><rect x="164" y="118" width="92" height="145" rx="20" fill="#14111f" stroke="#8b69b5"/><rect x="172" y="126" width="76" height="129" rx="15" fill="url(#unit)" stroke="#d7aaff"/><path d="M199 137h22m-19 107h16" stroke="#f0d7ff" stroke-width="2.5" stroke-linecap="round" opacity=".68"/></g>
+                <g data-motion="ink" fill="none" stroke="url(#ring)" stroke-width="2"><path d="M177 211h66v15h-66z" opacity=".18"/><path d="m185 211 15-37 16 37m-24-11h17m10-26h13l6 8-6 9h-13v20h14l7-10-8-10h-13" stroke-linejoin="round" stroke-linecap="round"/></g>
+                <g data-motion="ink"><rect x="40" y="139" width="101" height="28" rx="6" fill="#2a1b3e" stroke="#b48bdf"/><circle cx="52" cy="153" r="2.7" fill="#ecc4ff"/><text x="64" y="157" fill="#f2dcff" font-family="monospace" font-size="12" letter-spacing="1">ANDROID</text></g>
+                <g data-motion="ink"><rect x="294" y="219" width="78" height="28" rx="6" fill="#1e3037" stroke="#89c8c0"/><circle cx="306" cy="233" r="2.7" fill="#b2f6dc"/><text x="317" y="237" fill="#d0ffed" font-family="monospace" font-size="12" letter-spacing="1">iOS</text></g>
+                <g data-motion="ink" fill="#dec2ff"><circle cx="54" cy="82" r="2"/><circle cx="366" cy="117" r="2"/><circle cx="370" cy="304" r="2"/><circle cx="52" cy="256" r="2"/></g>
+              </svg>
+              <div class="art-top tiny"><span>Platform map</span><span>Fig. 01</span></div>
+              <div class="art-bottom tiny"><span>Kotlin Multiplatform</span><span>● Shared code</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="statusbar"><span data-motion="left">Portfolio / Overview</span><span data-motion="left">Android · iOS</span></div>
+      </div>
+      <div class="telemetry" aria-label="Career highlights">
+        <div class="stat" data-motion="rise"><svg class="i" aria-hidden="true"><use href="#i-work"/></svg><div><strong data-motion="left">2 Android apps</strong><small>Point of contact for MedEd &amp; Xylem</small></div></div>
+        <div class="stat" data-motion="rise"><svg class="i" aria-hidden="true"><use href="#i-pulse"/></svg><div><strong data-motion="left">99%+ crash-free</strong><small>Release stability reported in résumé</small></div></div>
+        <div class="stat" data-motion="rise"><svg class="i" aria-hidden="true"><use href="#i-branch"/></svg><div><strong data-motion="left">Android + iOS</strong><small>Kotlin Multiplatform in production</small></div></div>
+      </div>
+      <p class="scroll-note tiny" data-motion="rise">↓ &nbsp; Scroll to explore</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="section" id="work" tabindex="-1" aria-labelledby="work-title">
+      <div class="section-bar eyebrow"><svg class="i" aria-hidden="true"><use href="#i-work"/></svg><span data-motion="left">01 / Selected work</span><span data-motion="left">PhysicsWallah</span></div>
+      <div class="section-head"><div><h2 id="work-title" data-motion="rise">Shipping for learners.</h2><p data-motion="rise">I was the Android point of contact for two PhysicsWallah education apps: MedEd and Xylem.</p></div></div>
+      <div class="work-grid">
+        <article class="card" data-motion="scale">
+          <div class="work-art">
+            <span class="eyebrow" data-motion="left">01 · Medical education</span>
+            <svg viewBox="0 0 530 185" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs><pattern id="medGrid" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0v17" fill="none" stroke="#b5a0ce" opacity=".2"/></pattern><linearGradient id="medInk"><stop stop-color="#dabbfc"/><stop offset="1" stop-color="#8973df"/></linearGradient></defs>
+              <rect width="530" height="185" fill="url(#medGrid)"/>
+              <g data-motion="ink" fill="none" stroke="#e0baf7" opacity=".43"><circle cx="346" cy="94" r="116"/><circle cx="346" cy="94" r="96"/><circle cx="346" cy="94" r="76"/></g>
+              <g data-motion="ink"><rect x="267" y="28" width="158" height="130" rx="15" fill="#2a1e3d" stroke="#c491e0"/><rect x="281" y="42" width="130" height="102" rx="8" fill="#4a3364" stroke="#795b99"/><path d="M293 94h22l9-15 12 33 12-45 12 27h39" fill="none" stroke="url(#medInk)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+              <g data-motion="ink"><circle cx="428" cy="44" r="17" fill="#bb97ec"/><path d="M428 36v16m-8-8h16" stroke="#241637" stroke-width="2" stroke-linecap="round"/></g>
+              <g data-motion="ink" fill="none" stroke="#caace7"><path d="M87 116h131m-98 13h68m-53 13h42" opacity=".56"/><path d="M435 132h47m-25-10h25"/></g>
+            </svg>
+          </div>
+          <div class="work-copy">
+            <span class="overline eyebrow" data-motion="left">Production Android app</span><h3 data-motion="rise">MedEd</h3>
+            <p data-motion="rise">Android development for PhysicsWallah’s medical education app, with responsibility for feature delivery and release stability.</p>
+            <ul class="chips" aria-label="Related tools"><li class="chip" data-motion="scale">Kotlin</li><li class="chip" data-motion="scale">Jetpack Compose</li><li class="chip" data-motion="scale">MVVM</li></ul>
+            <details class="work-notes" data-motion="rise"><summary>What the role covered</summary><p>As the single point of contact, I worked on Android features and monitored releases using Crashlytics and ANR tracing.</p></details>
+          </div>
+        </article>
+        <article class="card" data-motion="scale">
+          <div class="work-art green">
+            <span class="eyebrow" data-motion="left">02 · Education</span>
+            <svg viewBox="0 0 530 185" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs><pattern id="xyGrid" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0v17" fill="none" stroke="#95c7bf" opacity=".2"/></pattern><linearGradient id="xyInk"><stop stop-color="#c1f9d5"/><stop offset="1" stop-color="#86cbe3"/></linearGradient></defs>
+              <rect width="530" height="185" fill="url(#xyGrid)"/>
+              <g data-motion="ink" fill="none" stroke="#9de9d4" opacity=".38"><ellipse cx="349" cy="95" rx="124" ry="57" transform="rotate(-24 349 95)"/><ellipse cx="349" cy="95" rx="129" ry="48" transform="rotate(17 349 95)"/></g>
+              <g data-motion="ink" transform="translate(349 93)"><path d="m0-63 95 52L0 41l-95-52Z" fill="#3c7468" stroke="#a8e7d0"/><path d="M-73 4v34L0 77l73-39V4L0 44Z" fill="#223f42" stroke="#69adac"/><path d="M0 44v33" stroke="#69adac"/><path d="m-31-13 22 13 41-24" fill="none" stroke="url(#xyInk)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+              <g data-motion="ink"><circle cx="445" cy="82" r="5" fill="#b7f9e2"/><circle cx="280" cy="43" r="3" fill="#bbf5d6"/><circle cx="448" cy="136" r="3" fill="#b7f9e2"/></g>
+              <g data-motion="ink" fill="none" stroke="#bbe6db"><path d="M91 117h113m-79 13h60m-46 13h26" opacity=".53"/><path d="M438 42h37m-27 10h27"/></g>
+            </svg>
+          </div>
+          <div class="work-copy">
+            <span class="overline eyebrow" data-motion="left">Production Android app</span><h3 data-motion="rise">Xylem</h3>
+            <p data-motion="rise">I was the Android engineering contact for Xylem, building features and helping keep releases stable.</p>
+            <ul class="chips" aria-label="Related tools"><li class="chip" data-motion="scale">Android</li><li class="chip" data-motion="scale">Coroutines</li><li class="chip" data-motion="scale">Crashlytics</li></ul>
+            <details class="work-notes" data-motion="rise"><summary>What the role covered</summary><p>My work across the two apps included Compose features, asynchronous Kotlin code, and investigating crashes and ANRs (when the app stops responding).</p></details>
+          </div>
+        </article>
+      </div>
+      <aside class="callout" data-motion="left"><svg class="i" aria-hidden="true"><use href="#i-branch"/></svg><p><strong>Kotlin Multiplatform at PW.</strong> I led the integration and helped deliver a production app for Android and iOS.</p><span class="tiny" data-motion="left">Android + iOS</span></aside>
+    </section>
+
+    <section class="section" id="experience" tabindex="-1" aria-labelledby="experience-title">
+      <div class="section-bar eyebrow"><svg class="i" aria-hidden="true"><use href="#i-time"/></svg><span data-motion="left">02 / Experience</span><span data-motion="left">Career timeline</span></div>
+      <div class="section-head"><div><h2 id="experience-title" data-motion="rise">From freelance to PhysicsWallah.</h2><p data-motion="rise">Client apps, early Android roles, and production work across mobile platforms.</p></div></div>
+      <ol class="timeline" style="list-style:none;margin:0;padding:0">
+        <li class="job"><span class="period tiny" data-motion="left">Apr 2026 – Present</span><span class="pin" data-motion="scale" aria-hidden="true"></span><div class="job-panel" data-motion="left"><div><h3>SDE 2</h3><p class="employer">PW (PhysicsWallah)</p></div><span class="eyebrow">Current role</span></div></li>
+        <li class="job"><span class="period tiny" data-motion="left">Jun 2023 – Apr 2026</span><span class="pin" data-motion="scale" aria-hidden="true"></span><div class="job-panel" data-motion="left"><div><h3>Android Developer · SDE 1</h3><p class="employer">PW (PhysicsWallah)</p><p>Built features with Compose and Coroutines, monitored Android release stability, and led Kotlin Multiplatform integration.</p></div></div></li>
+        <li class="job"><span class="period tiny" data-motion="left">May 2022 – May 2023</span><span class="pin" data-motion="scale" aria-hidden="true"></span><div class="job-panel" data-motion="left"><div><h3>Early Android roles</h3><p class="employer">PW (PhysicsWallah)</p><p>Started as an intern, contributing Kotlin features and UI, fixing bugs, and improving lifecycle handling.</p></div></div></li>
+        <li class="job"><span class="period tiny" data-motion="left">Mar 2021 – May 2022</span><span class="pin" data-motion="scale" aria-hidden="true"></span><div class="job-panel" data-motion="left"><div><h3>Freelance Android Developer</h3><p class="employer">Fiverr</p><p>Delivered Android apps for clients, focusing on usability and performance.</p></div></div></li>
+      </ol>
+    </section>
+
+    <section class="section" id="stack" tabindex="-1" aria-labelledby="stack-title">
+      <div class="section-bar eyebrow"><svg class="i" aria-hidden="true"><use href="#i-stack"/></svg><span data-motion="left">03 / Toolbox</span><span data-motion="left">Mobile stack</span></div>
+      <div class="section-head"><div><h2 id="stack-title" data-motion="rise">Tools I build with.</h2><p data-motion="rise">From native UI and shared code to architecture, deployment, and crash monitoring.</p></div></div>
+      <div class="stack-window">
+        <div class="chrome"><span class="dots" aria-hidden="true"><span></span><span></span><span></span></span><span class="chrome-title"><svg class="i" aria-hidden="true"><use href="#i-stack"/></svg> Toolbox Inspector</span><span class="chrome-side tiny">04 groups</span></div>
+        <div class="stack-body">
+          <div class="groups">
+            <article class="group" id="tool-android" data-motion="rise"><h3><svg class="i" aria-hidden="true"><use href="#i-work"/></svg>Native Android</h3><p>Android interfaces and navigation.</p><ul class="chips"><li class="chip" data-motion="scale">Kotlin</li><li class="chip" data-motion="scale">Java</li><li class="chip" data-motion="scale">Android SDK</li><li class="chip" data-motion="scale">Compose</li><li class="chip" data-motion="scale">Navigation</li></ul></article>
+            <article class="group" id="tool-shared" data-motion="rise"><h3><svg class="i" aria-hidden="true"><use href="#i-branch"/></svg>Shared code</h3><p>Kotlin across Android and iOS.</p><ul class="chips"><li class="chip" data-motion="scale">Kotlin Multiplatform</li><li class="chip" data-motion="scale">Coroutines</li><li class="chip" data-motion="scale">Gradle</li></ul></article>
+            <article class="group" id="tool-data" data-motion="rise"><h3><svg class="i" aria-hidden="true"><use href="#i-stack"/></svg>Architecture &amp; data</h3><p>Testable code and predictable data flow.</p><ul class="chips"><li class="chip" data-motion="scale">MVVM</li><li class="chip" data-motion="scale">Hilt</li><li class="chip" data-motion="scale">Room</li><li class="chip" data-motion="scale">Retrofit</li><li class="chip" data-motion="scale">REST APIs</li></ul></article>
+            <article class="group" id="tool-release" data-motion="rise"><h3><svg class="i" aria-hidden="true"><use href="#i-pulse"/></svg>Release &amp; reliability</h3><p>Builds, deployment, and crash monitoring.</p><ul class="chips"><li class="chip" data-motion="scale">Firebase</li><li class="chip" data-motion="scale">Crashlytics</li><li class="chip" data-motion="scale">Fastlane</li><li class="chip" data-motion="scale">CI/CD</li><li class="chip" data-motion="scale">Play Store</li></ul></article>
+          </div>
+          <aside class="inspector">
+            <span class="eyebrow" data-motion="left">In practice</span>
+            <div class="seg" data-js hidden role="group" aria-label="Choose a toolbox topic">
+              <button type="button" data-tool="android" aria-pressed="true" aria-controls="tool-note">Android</button><button type="button" data-tool="shared" aria-pressed="false" aria-controls="tool-note">Shared</button><button type="button" data-tool="data" aria-pressed="false" aria-controls="tool-note">Data</button><button type="button" data-tool="release" aria-pressed="false" aria-controls="tool-note">Release</button>
+            </div>
+            <div id="tool-note" aria-live="polite" aria-atomic="true"><h3 data-motion="rise">Native features</h3><p data-motion="rise">At PhysicsWallah I built and deployed features with Jetpack Compose, Kotlin Coroutines, and MVVM.</p></div>
+            <div class="stack-diagram tiny" aria-hidden="true"><span data-motion="scale">Build</span><span class="wire"></span><span data-motion="scale">Ship</span><span class="wire"></span><span data-motion="scale">Monitor</span></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" tabindex="-1" aria-labelledby="projects-title">
+      <div class="section-bar eyebrow"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg><span data-motion="left">04 / Open source</span><span data-motion="left">Public repositories</span></div>
+      <div class="section-head"><div><h2 id="projects-title" data-motion="rise">Early Android projects.</h2><p data-motion="rise">A few of the apps I built to explore social features, messaging, and offline data.</p></div>
+        <div class="seg" role="group" aria-label="Filter open-source projects" data-js hidden><button type="button" data-filter="all" aria-pressed="true" aria-controls="project-list">All</button><button type="button" data-filter="social" aria-pressed="false" aria-controls="project-list">Social</button><button type="button" data-filter="utility" aria-pressed="false" aria-controls="project-list">Utility</button></div>
+      </div>
+      <p class="sr" id="project-status" role="status"></p>
+      <div class="projects" id="project-list">
+        <article class="card project" data-project="social" data-motion="scale">
+          <div class="project-art"><span class="tiny" data-motion="left">P.01 / Social</span><svg viewBox="0 0 310 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g stroke="#9469ae" stroke-width="1" opacity=".47" fill="none" data-motion="ink"><circle cx="196" cy="78" r="66"/><circle cx="196" cy="78" r="54"/><circle cx="196" cy="78" r="41"/></g>
+            <g fill="#4d3565" stroke="#dfb6fe" data-motion="ink"><path d="M108 44h102a9 9 0 0 1 9 9v29a9 9 0 0 1-9 9h-71l-18 15V91h-13a9 9 0 0 1-9-9V53a9 9 0 0 1 9-9Z"/><path d="M224 75h25a6 6 0 0 1 6 6v24a6 6 0 0 1-6 6h-8v10l-13-10h-34a6 6 0 0 1-6-6v-8" fill="#3c2853"/></g>
+            <g stroke="#eed5ff" fill="none" stroke-linecap="round" data-motion="ink"><path d="M121 68h16l4-8 5 17 7-22 6 13h38" stroke-width="2"/></g>
+          </svg></div>
+          <div class="project-copy"><h3 data-motion="rise">Social Network</h3><p data-motion="rise">A Kotlin app for public posts, media sharing, and text or voice conversations, backed by Firebase.</p><a class="icon-link" href="https://github.com/akshat-sahijpal/Social-Network" data-motion="left">Social Network on GitHub <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </article>
+        <article class="card project" data-project="utility" data-motion="scale">
+          <div class="project-art"><span class="tiny" data-motion="left">P.02 / Utility</span><svg viewBox="0 0 310 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="none" stroke="#82b3ac" opacity=".55" data-motion="ink"><path d="M65 107h65m143-71h-57M79 119h58m114-94h-18"/><ellipse cx="177" cy="75" rx="85" ry="48" transform="rotate(-17 177 75)"/></g>
+            <g data-motion="ink"><rect x="130" y="29" width="93" height="94" rx="8" fill="#244247" stroke="#bbfbe4"/><path d="M142 49h66m-66 49h66m-66 9h45m-26-26h47m-47-10h47m-47-10h36" fill="none" stroke="#9bd1c4" stroke-width="2" stroke-linecap="round"/><rect x="141" y="58" width="16" height="26" rx="2" fill="#9ad1bc"/></g>
+            <g data-motion="ink"><circle cx="224" cy="112" r="15" fill="#baf4d6"/><path d="m218 112 4 4 8-8" fill="none" stroke="#1b4743" stroke-width="2" stroke-linecap="round"/></g>
+          </svg></div>
+          <div class="project-copy"><h3 data-motion="rise">News Now</h3><p data-motion="rise">A news reader with pagination and local caching, so previously fetched articles remain accessible offline.</p><a class="icon-link" href="https://github.com/akshat-sahijpal/News-Now" data-motion="left">News Now on GitHub <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </article>
+        <article class="card project" data-project="social" data-motion="scale">
+          <div class="project-art"><span class="tiny" data-motion="left">P.03 / Social</span><svg viewBox="0 0 310 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="none" stroke="#e5adab" opacity=".65" data-motion="ink"><ellipse cx="172" cy="75" rx="98" ry="48" transform="rotate(15 172 75)"/><ellipse cx="172" cy="75" rx="83" ry="54" transform="rotate(-28 172 75)"/><path d="m112 101 56-23 42-16 23 43m-64-27-14-36m14 36 23 40"/></g>
+            <g fill="#553743" stroke="#ffd0b6" data-motion="ink"><circle cx="112" cy="101" r="9"/><circle cx="210" cy="62" r="13"/><circle cx="233" cy="105" r="7"/><circle cx="155" cy="42" r="7"/><circle cx="192" cy="118" r="6"/></g>
+            <g data-motion="ink"><circle cx="169" cy="77" r="23" fill="#e8ae9d"/><circle cx="169" cy="72" r="4.3" fill="none" stroke="#4d2a39" stroke-width="1.7"/><path d="M161 86a8 7 0 0 1 16 0" fill="none" stroke="#4d2a39" stroke-width="1.7" stroke-linecap="round"/></g>
+          </svg></div>
+          <div class="project-copy"><h3 data-motion="rise">Social Graph</h3><p data-motion="rise">A Kotlin and Firebase project for posts, photo sharing, and conversations with friends.</p><a class="icon-link" href="https://github.com/akshat-sahijpal/Social-Graph" data-motion="left">Social Graph on GitHub <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="profile" tabindex="-1" aria-labelledby="profile-title">
+      <div class="section-bar eyebrow"><svg class="i" aria-hidden="true"><use href="#i-award"/></svg><span data-motion="left">05 / Credentials</span><span data-motion="left">Education &amp; recognition</span></div>
+      <div class="section-head"><div><h2 id="profile-title" data-motion="rise">Beyond the code.</h2></div></div>
+      <div class="profile-grid">
+        <article class="card records" data-motion="scale"><header data-motion="left"><svg class="i" aria-hidden="true"><use href="#i-award"/></svg><h3>Education &amp; recognition</h3></header>
+          <div class="record" data-motion="rise"><div><strong>B.Tech · Computer Science &amp; Engineering</strong><p>Punjabi University · 2019–2023</p></div></div>
+          <div class="record" data-motion="rise"><div><strong>PW Star Performer of the Month</strong><p>PhysicsWallah · July 2024</p></div></div>
+          <div class="record" data-motion="rise"><div><strong>Hacktoberfest 2021 contributor</strong><p>Open-source contributions</p></div></div>
+        </article>
+        <article class="card records" data-motion="scale"><header data-motion="left"><svg class="i" aria-hidden="true"><use href="#i-folder"/></svg><h3>Selected learning &amp; languages</h3></header>
+          <div class="record" data-motion="rise"><div><strong>Android App Development with Kotlin</strong><p>Udemy · 2021</p></div></div>
+          <div class="record" data-motion="rise"><div><strong>Explore Machine Learning</strong><p>Google · 2019</p></div></div>
+          <ul class="languages" aria-label="Languages"><li class="chip" data-motion="scale">Hindi · Native</li><li class="chip" data-motion="scale">Punjabi · Native</li><li class="chip" data-motion="scale">English · Professional</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact" tabindex="-1" aria-labelledby="contact-title">
+      <div class="section-bar eyebrow"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span data-motion="left">06 / Contact</span><span data-motion="left">Public profiles</span></div>
+      <div class="contact card" data-motion="scale">
+        <div><span class="eyebrow" data-motion="left">Get in touch</span><h2 id="contact-title" data-motion="rise">Let’s talk mobile.</h2><p data-motion="rise">Connect with me on LinkedIn or browse my public code on GitHub.</p></div>
+        <div class="contact-actions">
+          <a class="btn primary" id="linkedin" href="https://www.linkedin.com/in/akshat-sahijpal-651b441a6/" data-motion="rise"><svg class="i" aria-hidden="true"><use href="#i-in"/></svg>LinkedIn <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+          <a class="btn" href="https://github.com/akshat-sahijpal" data-motion="rise"><svg class="i" aria-hidden="true"><use href="#i-git"/></svg>GitHub <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+          <button class="btn" type="button" data-copy data-js hidden><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg>Copy LinkedIn URL</button>
+          <button class="btn" type="button" data-print data-js hidden><svg class="i" aria-hidden="true"><use href="#i-print"/></svg>Print</button>
+        </div>
+      </div>
+      <p id="copy-note" role="status" data-js hidden></p>
+    </section>
+  </div>
+</main>
+<footer class="wrap"><div class="foot-inner"><span data-motion="left">Akshat Sahijpal · Mobile developer</span><a class="icon-link" href="#overview" data-motion="left">Back to desktop <svg class="i" aria-hidden="true"><use href="#i-up"/></svg></a></div></footer>
+<nav class="dock" aria-label="Quick navigation">
+  <a href="#overview" aria-label="Desktop" aria-current="location"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg><span class="dock-label" aria-hidden="true">Desktop</span></a>
+  <a href="#work" aria-label="Selected work"><svg class="i" aria-hidden="true"><use href="#i-work"/></svg><span class="dock-label" aria-hidden="true">Selected work</span></a>
+  <a href="#experience" aria-label="Experience"><svg class="i" aria-hidden="true"><use href="#i-time"/></svg><span class="dock-label" aria-hidden="true">Experience</span></a>
+  <a href="#stack" aria-label="Toolbox"><svg class="i" aria-hidden="true"><use href="#i-stack"/></svg><span class="dock-label" aria-hidden="true">Toolbox</span></a>
+  <a href="#projects" aria-label="Open source"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg><span class="dock-label" aria-hidden="true">Open source</span></a>
+  <a href="#contact" aria-label="Contact"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span class="dock-label" aria-hidden="true">Contact</span></a>
+</nav>
+<dialog id="palette" aria-labelledby="palette-title">
+  <div class="palette-head"><h2 id="palette-title">Find in portfolio</h2><button type="button" aria-label="Close search" data-close><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+  <label class="query"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg><span class="sr">Search sections and actions</span><input type="search" id="query" placeholder="Try “Android” or “projects”" autocomplete="off"></label>
+  <ul class="commands" aria-label="Results">
+    <li data-command="home desktop overview akshat"><a href="#overview">Overview <span class="tiny">Section</span></a></li>
+    <li data-command="work apps meded xylem android kmm"><a href="#work">Selected work <span class="tiny">Section</span></a></li>
+    <li data-command="experience physicswallah jobs pw career timeline roles"><a href="#experience">Experience <span class="tiny">Section</span></a></li>
+    <li data-command="stack toolbox kotlin android ios skills tools"><a href="#stack">Toolbox <span class="tiny">Section</span></a></li>
+    <li data-command="projects github code social news open source"><a href="#projects">Open source <span class="tiny">Section</span></a></li>
+    <li data-command="credentials education university awards languages certificates"><a href="#profile">Credentials <span class="tiny">Section</span></a></li>
+    <li data-command="contact linkedin github connect"><a href="#contact">Contact <span class="tiny">Section</span></a></li>
+    <li data-command="print resume pdf"><button data-print type="button">Print portfolio <span class="tiny">Action</span></button></li>
+  </ul>
+  <p class="command-help" id="result-status" role="status">Use ↑ ↓ to move, Enter to open, or Esc to close.</p>
+</dialog>
+<script>
+(() => {
+  'use strict';
+  const $ = (q, root = document) => root.querySelector(q);
+  const $$ = (q, root = document) => Array.from(root.querySelectorAll(q));
+  const root = document.documentElement;
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const sections = $$('main section[id]');
+  const nav = $$('nav a[href^="#"]');
+  const reading = $('.reading-line');
+  let queued = false;
+  let active;
+  const paintScroll = () => {
+    queued = false;
+    const scroll = window.scrollY;
+    const max = root.scrollHeight - innerHeight;
+    reading.style.transform = `scaleX(${max > 0 ? Math.max(0, Math.min(1, scroll / max)) : 0})`;
+    const marker = Math.min(250, innerHeight * .42);
+    const current = max > 0 && scroll >= max - 3 ? sections.at(-1) :
+      sections.filter(s => s.getBoundingClientRect().top <= marker).at(-1) || sections[0];
+    if (active === current.id) return;
+    active = current.id;
+    nav.forEach(link => {
+      if (link.hash === '#' + active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  };
+  const onScroll = () => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(paintScroll);
+  };
+  addEventListener('scroll', onScroll, {passive:true});
+  addEventListener('resize', onScroll);
+  addEventListener('pageshow', onScroll);
+  paintScroll();
+
+  // Content has no hidden initial state. These one-shot cues play only when a
+  // target enters the viewport and never run when reduced motion is requested.
+  const targets = $$('[data-motion]');
+  const frames = {
+    rise:[{opacity:.59,transform:'translateY(13px)'},{opacity:1,transform:'none'}],
+    left:[{opacity:.61,transform:'translateX(-9px)'},{opacity:1,transform:'none'}],
+    scale:[{opacity:.66,transform:'scale(.966)'},{opacity:1,transform:'none'}],
+    ink:[{opacity:.24},{opacity:1}]
+  };
+  root.dataset.motionTargets = targets.length;
+  root.dataset.motionPlayed = '0';
+  let played = 0;
+  const running = new Set();
+  let observer;
+  function setMotion() {
+    if (observer) observer.disconnect();
+    for (const animation of running) animation.cancel();
+    running.clear();
+    if (motion.matches || !('IntersectionObserver' in window) || !Element.prototype.animate) return;
+    observer = new IntersectionObserver(entries => {
+      entries.forEach((entry, index) => {
+        const el = entry.target;
+        if (!entry.isIntersecting || motion.matches || el.dataset.revealed) return;
+        el.dataset.revealed = 'true';
+        observer.unobserve(el);
+        const animation = el.animate(frames[el.dataset.motion], {
+          duration:el.dataset.motion === 'ink' ? 510 : 420,
+          delay:Math.min(96, (index % 8) * 13),
+          easing:'cubic-bezier(.2,.72,.24,1)', fill:'backwards'
+        });
+        running.add(animation);
+        const finish = () => running.delete(animation);
+        animation.onfinish = finish;
+        animation.oncancel = finish;
+        root.dataset.motionPlayed = ++played;
+      });
+    }, {threshold:.16});
+    targets.filter(el => !el.dataset.revealed).forEach(el => observer.observe(el));
+  }
+  setMotion();
+  motion.addEventListener('change', setMotion);
+
+  const tools = {
+    android:['Native features','At PhysicsWallah I built and deployed features with Jetpack Compose, Kotlin Coroutines, and MVVM.'],
+    shared:['One codebase, two platforms','At PhysicsWallah I led the Kotlin Multiplatform integration and helped deliver a production app for Android and iOS.'],
+    data:['Offline reading','News Now fetches stories with Retrofit, caches them locally, and paginates results in the app.'],
+    release:['Watching releases','I used Firebase Crashlytics and ANR tracing to track release stability. My résumé reports a 99%+ crash-free rate.']
+  };
+  const toolButtons = $$('[data-tool]');
+  const toolNote = $('#tool-note');
+  $('#tool-android').dataset.active = 'true';
+  toolButtons.forEach(button => button.addEventListener('click', () => {
+    const key = button.dataset.tool;
+    toolButtons.forEach(b => {
+      b.setAttribute('aria-pressed', b === button);
+      $('#tool-' + b.dataset.tool).dataset.active = String(b === button);
+    });
+    $('h3', toolNote).textContent = tools[key][0];
+    $('p', toolNote).textContent = tools[key][1];
+  }));
+  const filters = $$('[data-filter]');
+  const projects = $$('[data-project]');
+  filters.forEach(button => button.addEventListener('click', () => {
+    const key = button.dataset.filter;
+    filters.forEach(b => b.setAttribute('aria-pressed', b === button));
+    projects.forEach(p => {p.hidden = key !== 'all' && p.dataset.project !== key;});
+    const total = projects.filter(p => !p.hidden).length;
+    $('#project-status').textContent = `${total} ${total === 1 ? 'project' : 'projects'} shown.`;
+    onScroll();
+  }));
+
+  const palette = $('#palette');
+  const input = $('#query');
+  const commands = $$('[data-command]', palette);
+  const resultStatus = $('#result-status');
+  let opener;
+  let routeTarget;
+  const visibleCommands = () => commands.filter(li => !li.hidden).map(li => $('a,button', li));
+  const filterCommands = () => {
+    const words = input.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    commands.forEach(li => {li.hidden = words.some(word => !li.dataset.command.includes(word));});
+    const n = visibleCommands().length;
+    resultStatus.textContent = !words.length ? 'Use ↑ ↓ to move, Enter to open, or Esc to close.' :
+      n ? `${n} ${n === 1 ? 'result' : 'results'}. Press Enter to open the first result.` : 'No matches. Try a section name like “work”.';
+  };
+  function openPalette() {
+    if (palette.open || typeof palette.showModal !== 'function') return;
+    opener = document.activeElement;
+    routeTarget = null;
+    input.value = '';
+    filterCommands();
+    palette.showModal();
+    input.focus();
+  }
+  function navigate(hash) {
+    const section = document.getElementById(hash.slice(1));
+    if (!section) return;
+    if (location.hash !== hash) history.pushState(null, '', hash);
+    section.focus({preventScroll:true});
+    section.scrollIntoView();
+    onScroll();
+  }
+  if (typeof palette.showModal === 'function') {
+    const mac = /Mac|iPhone|iPad/.test(navigator.platform);
+    $('#shortcut').textContent = mac ? '⌘ K' : 'Ctrl K';
+    $('[data-palette]').setAttribute('aria-keyshortcuts', mac ? 'Meta+K' : 'Control+K');
+    $('[data-palette]').addEventListener('click', openPalette);
+    addEventListener('keydown', e => {
+      if ((e.metaKey || e.ctrlKey) && !e.altKey && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        openPalette();
+      }
+    });
+    input.addEventListener('input', filterCommands);
+    palette.addEventListener('keydown', e => {
+      const items = visibleCommands();
+      const at = items.indexOf(document.activeElement);
+      if (e.key === 'Enter' && document.activeElement === input && items.length) {
+        e.preventDefault();
+        items[0].click();
+      } else if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && items.length && (at >= 0 || document.activeElement === input)) {
+        e.preventDefault();
+        const next = e.key === 'ArrowDown' ? at + 1 : at < 0 ? items.length - 1 : at - 1;
+        (items[next] || input).focus();
+      }
+    });
+    $$('a', palette).forEach(link => link.addEventListener('click', e => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      routeTarget = link.hash;
+      palette.close();
+    }));
+    $('[data-close]').addEventListener('click', () => palette.close());
+    palette.addEventListener('click', e => {
+      if (e.target !== palette) return;
+      const rect = palette.getBoundingClientRect();
+      if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) palette.close();
+    });
+    palette.addEventListener('close', () => {
+      if (routeTarget) navigate(routeTarget);
+      else if (opener instanceof HTMLElement) opener.focus({preventScroll:true});
+      routeTarget = null;
+    });
+  }
+  $$('[data-print]').forEach(button => button.addEventListener('click', () => {
+    if (palette.open) palette.close();
+    window.print();
+  }));
+  $('[data-copy]').addEventListener('click', async () => {
+    const url = $('#linkedin').href;
+    const note = $('#copy-note');
+    try {
+      await navigator.clipboard.writeText(url);
+      note.textContent = 'LinkedIn URL copied.';
+    } catch {
+      note.textContent = 'Select and copy: ' + url;
+    }
+  });
+  $$('[data-js]').forEach(el => {
+    if (!el.hasAttribute('data-palette') || typeof palette.showModal === 'function') el.hidden = false;
+  });
+})();
+</script>
+</body>
+</html>
